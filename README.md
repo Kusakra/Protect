@@ -4,5 +4,8 @@
 # 游戏玩法
 ![gameplay](/images/gameplay.png)
 ---
+# 肉鸽截图
+![gameplay](/images/rougelike.png)
+---
 # 游戏结算
 ![settlement](/images/settlement.png)
